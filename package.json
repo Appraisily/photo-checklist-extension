@@ -1,0 +1,11 @@
+{
+  "name": "appraisily-photo-checklist-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension MVP for collecting appraisal-ready photo checklists.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/build.mjs --validate-only"
+  }
+}

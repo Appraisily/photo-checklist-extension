@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Appraisily Photo Checklist",
+  "version": "0.1.0",
+  "description": "A simple checklist to help you capture appraisal-ready photos for art, antiques, jewelry, furniture, and collectibles.",
+  "action": {
+    "default_title": "Appraisily Photo Checklist",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

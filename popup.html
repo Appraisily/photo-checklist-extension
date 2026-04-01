@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Appraisily Photo Checklist</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div class="brand">
+          <img src="./icons/icon48.png" alt="" class="brand__logo" />
+          <div>
+            <h1>Photo Checklist</h1>
+            <p>Capture appraisal-ready photos before you submit an item.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label class="field">
+          <span class="field__label">Item type</span>
+          <select id="itemType" class="field__control"></select>
+        </label>
+      </section>
+
+      <section class="panel panel--muted">
+        <div class="panel__row">
+          <strong id="progressLabel">0 of 0 complete</strong>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress" aria-hidden="true">
+          <div id="progressBar" class="progress__bar"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 id="checklistTitle">Checklist</h2>
+        <ul id="checklist" class="checklist"></ul>
+      </section>
+
+      <section class="panel">
+        <label class="field">
+          <span class="field__label">Notes</span>
+          <textarea
+            id="notes"
+            class="field__control field__control--textarea"
+            placeholder="Add dimensions, damage, marks, or documents available."
+          ></textarea>
+        </label>
+      </section>
+
+      <section class="panel panel--muted">
+        <p class="helper">
+          This extension does not estimate value or authenticate items. It only helps you collect better reference photos.
+        </p>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__actions">
+          <button id="copySummary" class="button button--primary">Copy summary</button>
+          <button id="resetChecklist" class="button button--secondary">Reset</button>
+        </div>
+        <a
+          class="footer__link"
+          href="https://appraisily.com/resources/appraisal-photo-checklist"
+          target="_blank"
+          rel="noreferrer"
+        >More photo guidance</a>
+        <p id="statusMessage" class="status" role="status" aria-live="polite"></p>
+      </footer>
+    </main>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>
